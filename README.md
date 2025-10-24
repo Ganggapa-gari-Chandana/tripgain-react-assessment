@@ -1,2 +1,2 @@
 # tripgain-react-assessment
-React JS Developer Assessment – Flight Search + Gemini Summarization
+React JS Developer Assessment 
